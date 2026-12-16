@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "hw_p18\\x64\\Debug\\hw_p18.obj",
+            "outputs": [
+                "hw_p18\\x64\\Debug\\hw_p18.cpp.obj.dt.module.json",
+                "hw_p18\\x64\\Debug\\hw_p18.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

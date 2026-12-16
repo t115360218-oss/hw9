@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "hw_15\\x64\\Debug\\hw_15.obj",
+            "outputs": [
+                "hw_15\\x64\\Debug\\hw_15.cpp.obj.dt.module.json",
+                "hw_15\\x64\\Debug\\hw_15.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
